@@ -3,7 +3,7 @@
 
 package:
   name: r-selenider
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0a72e639a6c41993ce4b5868dad013fdab76578fcca884655b2704d223a2f9dd
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
